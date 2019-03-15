@@ -13,3 +13,5 @@ In order for this project to work you must:
 4) Install APK "com.hussainlabs.androiddevelopmentcourse" onto emulated devices
 5) Start Appium Studio 
 6) Update the Udid for each device within MobileCapabilities.mobileCaps
+
+READY TO GO!!!
